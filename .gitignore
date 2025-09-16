@@ -1,24 +1,13 @@
-# Strict: ignore everything by default
+# Ignore everything by default
 *
 
-# Allow folders so Git can see files inside them
-!*/
-
-# Keep only documentation and images
+# Allow wiki Markdown pages anywhere
 !*.md
 !*.markdown
 
-# Images (common formats)
-!*.png
-!*.jpg
-!*.jpeg
-!*.gif
-!*.svg
-!*.webp
-!*.ico
-
-# (Optional) allow PDFs if you attach guides/specs
-!*.pdf
+# Allow the assets folder and all its contents
+!assets/
+!assets/**
 
 # Keep these utility files if present
 !.gitignore
