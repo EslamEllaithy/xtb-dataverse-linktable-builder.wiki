@@ -1,5 +1,3 @@
-![Icon](/assets/nn-converter-icon.png)
-
 # Dataverse LinkTable Maker
 
 Convert any **out-of-box N:N (many-to-many) relationship** in Microsoft Dataverse or Microsoft Dynamics 365 CRM into records of your **own custom link table** (intermediate entity).  
