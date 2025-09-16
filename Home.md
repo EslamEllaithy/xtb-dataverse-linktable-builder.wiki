@@ -1,4 +1,4 @@
-﻿![Icon](/Assets/NNConverterIcon.png)
+![NNConverterIcon](/assets/NNConverterIcon.png)
 
 # Dataverse LinkTable Maker
 
