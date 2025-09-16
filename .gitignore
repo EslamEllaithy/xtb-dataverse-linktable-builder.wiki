@@ -1,0 +1,25 @@
+# Strict: ignore everything by default
+*
+
+# Allow folders so Git can see files inside them
+!*/
+
+# Keep only documentation and images
+!*.md
+!*.markdown
+
+# Images (common formats)
+!*.png
+!*.jpg
+!*.jpeg
+!*.gif
+!*.svg
+!*.webp
+!*.ico
+
+# (Optional) allow PDFs if you attach guides/specs
+!*.pdf
+
+# Keep these utility files if present
+!.gitignore
+!.gitkeep
